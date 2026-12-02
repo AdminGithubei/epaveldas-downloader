@@ -1,0 +1,5 @@
+Flask>=3,<4
+gunicorn>=23,<26
+requests>=2.32,<3
+Pillow>=11,<14
+img2pdf>=0.5,<1
